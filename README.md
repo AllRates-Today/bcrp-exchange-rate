@@ -32,14 +32,14 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-01 by Central Reserve Bank of Peru — 4 rates. Updated 2026-12-03.</summary>
+<summary>Table as text: published 2026-12-02 by Central Reserve Bank of Peru — 4 rates. Updated 2026-12-04.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| EUR | PEN | buy | 3.606 |
-| EUR | PEN | sell | 3.822 |
-| USD | PEN | buy | 3.468 |
-| USD | PEN | sell | 3.476 |
+| EUR | PEN | buy | 3.525 |
+| EUR | PEN | sell | 3.812 |
+| USD | PEN | buy | 3.471 |
+| USD | PEN | sell | 3.477 |
 
 </details>
 
