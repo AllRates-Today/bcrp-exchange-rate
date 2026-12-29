@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by Central Reserve Bank of Peru — 2 rates. Updated 2026-12-25.</summary>
+<summary>Table as text: published 2026-12-24 by Central Reserve Bank of Peru (the API currently flags this table as stale) — 2 rates. Updated 2026-12-29.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
